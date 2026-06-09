@@ -1,0 +1,6 @@
+{
+  "name": "PrimeFit Club",
+  "description": "A premium luxury fitness club experience with personal training, state-of-the-art facilities, and advanced progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
